@@ -10,7 +10,7 @@ http://example.com
 
 ## 間違えたテキストは
 ```
-\~~Mistaken text.~~
+~~Mistaken text.~~
 ```
 ~~Mistaken text.~~
 
