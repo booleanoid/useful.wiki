@@ -1,18 +1,18 @@
 # Git Hub Markdown のリストを集めました。
 
 
-##
-
-
 wow_great_stuff
+
 
 ## URLは自動でリンク付されます。
 http://example.com
 
-## 間違えたテキストは
-\~~Mistaken text.~~
-~~Mistaken text.~~
 
+## 間違えたテキストは
+```
+\~~Mistaken text.~~
+```
+~~Mistaken text.~~
 
 ## 枠で囲う場合
 \`\`\`
